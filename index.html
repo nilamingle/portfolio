@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nilam Ingle — Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <span class="nav-logo">NI<span class="dot">.</span></span>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact" class="nav-cta">Let's talk</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg-glow"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Software Developer · 4 years experience</p>
+      <h1 class="hero-name">
+        <span class="char-wrap" id="heroName"></span>
+      </h1>
+      <p class="hero-tagline">I build things that live on the internet —<br/>clean, fast, and built to last.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View my work</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="container about-grid">
+      <div class="about-text">
+        <div class="about-photo-wrapper">
+          <img src="profile.jpg" alt="Nilam Ingle" class="about-photo" onerror="this.parentElement.style.display='none'" />
+        </div>
+        <p class="section-label">About me</p>
+        <h2 class="section-heading">Developer by craft,<br/>problem-solver by nature</h2>
+        <p class="about-body">
+          I'm a software developer with 4 years of experience turning complex ideas into clean, performant products. I care about code quality, user experience, and the details that most people miss.
+        </p>
+        <p class="about-body">
+          When I'm not building, I'm exploring new tools, contributing to open source, or thinking about systems that scale.
+        </p>
+        <a href="Resume.pdf" target="_blank" rel="noopener" class="btn btn-outline">Download Resume</a>
+      </div>
+      <div class="about-stats">
+        <div class="stat-card">
+          <span class="stat-num">4<span class="stat-plus">+</span></span>
+          <span class="stat-label">Years of experience</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">10<span class="stat-plus">+</span></span>
+          <span class="stat-label">Projects shipped</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">10<span class="stat-plus">+</span></span>
+          <span class="stat-label">Happy clients</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">∞</span>
+          <span class="stat-label">Lines of coffee</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Selected work</p>
+        <h2 class="section-heading">Things I've built</h2>
+        <p class="projects-split-label">Personal Projects</p>
+      </div>
+      <div class="projects-grid">
+
+        <!-- PERSONAL: ART -->
+        <article class="project-card project-card--featured">
+          <div class="project-card-inner">
+            <div class="project-meta">
+              <span class="project-tag">Personal · Web App</span>
+              <span class="project-year">2024</span>
+            </div>
+            <h3 class="project-title">ART — Artist Management Platform</h3>
+            <p class="project-desc">A full-stack platform for managing artists, bookings, and schedules. Built a REST API backend in Python/Django that handles artist profiles, event calendars, and contract tracking — with a React frontend that keeps managers and artists on the same page in real time.</p>
+            <div class="project-tech">
+              <span>React</span><span>Python</span><span>PostgreSQL</span><span>Django</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link project-link--placeholder">Live site (coming soon)</a>
+              <a href="#" class="project-link project-link--ghost">GitHub ↗</a>
+            </div>
+          </div>
+          <div class="project-card-glow"></div>
+        </article>
+
+        <!-- PERSONAL: E-COMMERCE -->
+        <article class="project-card project-card--featured">
+          <div class="project-card-inner">
+            <div class="project-meta">
+              <span class="project-tag">Personal · E-Commerce</span>
+              <span class="project-year">2024</span>
+            </div>
+            <h3 class="project-title">Full-Stack E-Commerce Store</h3>
+            <p class="project-desc">End-to-end e-commerce application with product listings, cart management, order processing, and an admin dashboard. Django powers the backend API and auth; React handles the storefront; PostgreSQL manages inventory and order data.</p>
+            <div class="project-tech">
+              <span>React</span><span>Django</span><span>PostgreSQL</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link project-link--placeholder">Live site (coming soon)</a>
+              <a href="#" class="project-link project-link--ghost">GitHub ↗</a>
+            </div>
+          </div>
+          <div class="project-card-glow"></div>
+        </article>
+
+      </div>
+
+      <!-- OFFICE PROJECTS -->
+      <div class="office-projects-header">
+        <p class="projects-split-label">Professional Work</p>
+        <span class="nda-info">Client projects — details shared on request</span>
+      </div>
+      <div class="projects-grid projects-grid--office">
+
+        <!-- Employee Digital Portal -->
+        <article class="project-card project-card--office">
+          <div class="project-card-inner">
+            <div class="project-meta">
+              <span class="project-tag">Enterprise</span>
+              <span class="nda-badge">🔒 Confidential</span>
+            </div>
+            <h3 class="project-title">Employee Digital Portal</h3>
+            <p class="project-desc">An internal HR and operations portal enabling employees to manage leave, payroll, onboarding documents, and team communications — reducing manual admin overhead significantly.</p>
+            <div class="project-tech">
+              <span>Django</span><span>React</span><span>PostgreSQL</span>
+            </div>
+          </div>
+          <div class="project-card-glow"></div>
+        </article>
+
+        <!-- Iron Lady LMS -->
+        <article class="project-card project-card--office">
+          <div class="project-card-inner">
+            <div class="project-meta">
+              <span class="project-tag">EdTech · LMS</span>
+              <span class="nda-badge">🔒 Confidential</span>
+            </div>
+            <h3 class="project-title">Iron Lady — Leadership LMS</h3>
+            <p class="project-desc">Learning management system for Iron Lady, a women's leadership platform with 78,000+ members across India. Built course delivery, progress tracking, and community features for their flagship leadership programs.</p>
+            <div class="project-tech">
+              <span>React.js</span><span>Node.js</span>
+            </div>
+          </div>
+          <div class="project-card-glow"></div>
+        </article>
+
+        <!-- NSE -->
+        <article class="project-card project-card--office">
+          <div class="project-card-inner">
+            <div class="project-meta">
+              <span class="project-tag">FinTech · Government</span>
+              <span class="nda-badge">🔒 Confidential</span>
+            </div>
+            <h3 class="project-title">Stock Market Website</h3>
+            <p class="project-desc">Contributed to a public-facing web platform for India's largest Stock Exchange. Developed high-performance, data-driven UI components handling live market data and regulatory information at scale.</p>
+            <div class="project-tech">
+              <span>Spring Boot</span><span>Angular</span>
+            </div>
+          </div>
+          <div class="project-card-glow"></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">What I work with</p>
+        <h2 class="section-heading">My toolkit</h2>
+      </div>
+      <div class="skills-blocks">
+        <div class="skill-group">
+          <h3 class="skill-group-title">Frontend</h3>
+          <div class="skill-pills">
+            <span class="pill">React</span>
+            <span class="pill">Next.js</span>
+            <span class="pill">TypeScript</span>
+            <span class="pill">Tailwind CSS</span>
+            <span class="pill">HTML / CSS</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-group-title">Backend</h3>
+          <div class="skill-pills">
+            <span class="pill">Python</span>
+            <span class="pill">Django</span>
+            <span class="pill">Node.js</span>
+            <span class="pill">REST APIs</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-group-title">Database & Cloud</h3>
+          <div class="skill-pills">
+            <span class="pill">PostgreSQL</span>
+            <span class="pill">Redis</span>
+            <span class="pill">AWS</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-group-title">Tools & Workflow</h3>
+          <div class="skill-pills">
+            <span class="pill">Git / GitHub</span>
+            <span class="pill">Docker</span>
+            <span class="pill">Figma</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="section certifications" id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Anthropic · 2025</p>
+        <h2 class="section-heading">Certifications</h2>
+      </div>
+      <div class="cert-grid">
+
+        <div class="cert-card">
+          <div class="cert-issuer">
+            <span class="cert-logo">✦</span>
+            <span class="cert-org">Anthropic</span>
+          </div>
+          <h3 class="cert-title">Claude 101</h3>
+          <p class="cert-desc">Foundations of working effectively with Claude — prompting, collaboration techniques, and getting the most out of AI in professional workflows.</p>
+          <div class="cert-meta">
+            <span class="cert-detail">12 Lectures · 1 hr</span>
+            <span class="cert-badge">Certified</span>
+          </div>
+          <div class="cert-actions">
+            <a href="#" target="_blank" class="cert-link">View credential ↗</a>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-issuer">
+            <span class="cert-logo">✦</span>
+            <span class="cert-org">Anthropic</span>
+          </div>
+          <h3 class="cert-title">Claude Platform 101</h3>
+          <p class="cert-desc">Building on the Claude API — integrating AI into products, working with the Anthropic platform, and engineering AI-powered applications.</p>
+          <div class="cert-meta">
+            <span class="cert-detail">12 Lectures · 1 hr</span>
+            <span class="cert-badge">Certified</span>
+          </div>
+          <div class="cert-actions">
+            <a href="#" target="_blank" class="cert-link">View credential ↗</a>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-issuer">
+            <span class="cert-logo">✦</span>
+            <span class="cert-org">Anthropic</span>
+          </div>
+          <h3 class="cert-title">Claude Code 101</h3>
+          <p class="cert-desc">Agentic coding with Claude Code — using AI for real engineering workflows, from writing and debugging code to managing complex development tasks.</p>
+          <div class="cert-meta">
+            <span class="cert-detail">12 Lectures · 1 hr</span>
+            <span class="cert-badge">Certified</span>
+          </div>
+          <div class="cert-actions">
+            <a href="#" target="_blank" class="cert-link">View credential ↗</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="container contact-inner">
+      <div class="contact-glow"></div>
+      <p class="section-label">What's next?</p>
+      <h2 class="contact-heading">Let's build something<br/><span class="gradient-text">remarkable.</span></h2>
+      <p class="contact-sub">Whether you have a project in mind, a role to fill, or just want to connect — my inbox is open.</p>
+      <a href="mailto:you@email.com" class="btn btn-primary btn-large">Say hello ↗</a>
+      <div class="contact-socials">
+        <a href="https://github.com/nilamingle" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/nilamingle" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="nav-logo">NI<span class="dot">.</span></span>
+      <span class="footer-copy">Designed & built by Nilam Ingle · 2025</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
